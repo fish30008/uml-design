@@ -1,6 +1,6 @@
 # UML Design skill
 
-Design or review UML from requirements, source code, reports, or an existing model. The skill covers use case, class, sequence, communication, activity, state machine, component, and deployment diagrams. It uses editable PlantUML by default when the request and project leave the format open.
+Design or review UML from requirements, source code, reports, or an existing model. Implement a use case from UML in an existing codebase using the [UML-to-code workflow](skills/uml-design/references/uml-to-code.md). The skill covers use case, class, sequence, communication, activity, state machine, component, and deployment diagrams. It uses editable PlantUML by default when the request and project leave the format open.
 
 ## Use in Codex
 

@@ -1,11 +1,15 @@
 ---
 name: uml-design
-description: Use when designing, reviewing, documenting, or translating UML diagrams or models from requirements, code, reports, or existing models. Covers use case, class, sequence, communication, activity, state machine, component, and deployment diagrams, including PlantUML and multi-view UML reports.
+description: Use when implementing a use case from UML in a codebase or designing, reviewing, and documenting UML from requirements, code, reports, or existing models. Covers use case, class, sequence, communication, activity, state machine, component, and deployment diagrams, including PlantUML and multi-view reports.
 ---
 
 # UML Design
 
 Treat each diagram as a view of the same system. Choose the view that answers the reader's question and keep names, responsibilities, and outcomes consistent across views.
+
+## Implement a use case from UML
+
+When the user asks for code, follow [Implementing from UML](references/uml-to-code.md) to map one coherent scenario to project entry points, implement its behavior, and verify its outcomes. Use the design workflow below for requests to create or review diagrams.
 
 ## Design or revise a model
 

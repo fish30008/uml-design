@@ -1,6 +1,6 @@
 ---
 name: uml-design
-description: Use when implementing a use case from UML or designing, reviewing, and documenting UML from requirements, code, images, reports, or existing models. Covers use case, class, sequence, communication, activity, state machine, component, and deployment diagrams, including PlantUML and multi-view reports.
+description: Use when implementing a use case from UML in a codebase or designing, reviewing, and documenting UML from requirements, code, reports, or existing models. Covers use case, class, sequence, communication, activity, state machine, component, and deployment diagrams, including PlantUML and multi-view reports.
 ---
 
 # UML Design
@@ -11,13 +11,11 @@ Treat each diagram as a view of the same system. Choose the view that answers th
 
 When the user asks for code, follow [Implementing from UML](references/uml-to-code.md) to map one coherent scenario to project entry points, implement its behavior, and verify its outcomes. Use the design workflow below for requests to create or review diagrams.
 
-For diagram photos, screenshots, or cross-view reviews, use [Reviewing UML diagrams from images](references/image-review.md). It also covers deployment sizing when the input includes capacity figures.
-
 ## Design or revise a model
 
 1. Establish the system boundary, audience, and level of detail. Determine whether the task documents an existing system or proposes a design. Ground existing behavior in the supplied requirements, code, or model. Mark proposals, assumptions, and unresolved rules where they affect the diagram. Ask only for missing decisions that prevent meaningful progress.
 2. Use the requested diagram type or use the table below. Build the smallest set that covers the requested questions. Read the relevant sections of the [offline notation reference](references/notation.md). Consult linked sources when exact version-specific conformance is required.
-3. Draft the elements and relationships before choosing the layout. Use the project's domain terms and existing diagram conventions. For multi-view work, give related views a shared scenario name or requirement ID and use the same success and failure outcomes.
+3. Draft the elements and relationships before choosing the layout. Use the project's domain terms. When creating views, follow the requested or existing style. Otherwise, apply the [diagram style guide](references/diagram-style.md) for layout, labels, colors, and figure captions. Give related views a shared scenario name or requirement ID and use the same success and failure outcomes.
 4. Apply the checks below and deliver editable source in the requested format. For a report or an archive-based task, read [Report and model examples](references/report-and-model-examples.md).
 
 | Question | View |

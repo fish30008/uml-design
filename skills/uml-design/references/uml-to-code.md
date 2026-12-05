@@ -4,7 +4,7 @@ Use the diagrams and requirements to establish observable behavior. Work through
 
 ## Establish scope and behavior
 
-1. Select the requested use case or the smallest coherent slice of a broader request. Locate the relevant input diagrams or model exports. Read requirements and identify whether each view describes the current system or the intended change.
+1. Select the requested use case or the smallest coherent slice of a broader request. Locate the relevant input diagrams or model exports. If a photo or screenshot is the source, use [the image review guidance](image-review.md) to establish which rules can be read. Read requirements and identify whether each view describes the current system or the intended change.
 2. Record the actor and entry point, preconditions, success outcome, and documented rejection or failure outcomes. Trace each state or data change to its triggering input and guard. Keep requirement IDs and labels where the model provides them.
 3. Compare the views with each other and the current code. Existing code establishes current behavior. Apply the requested target behavior within scope. If authoritative sources conflict, identify the exact rule and its competing interpretations. Ask when choosing would materially change the requested behavior or data contract. Proceed with independent work and record any reversible assumptions. Leave unrelated use cases outside the slice.
 

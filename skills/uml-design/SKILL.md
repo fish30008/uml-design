@@ -10,7 +10,7 @@ Treat each diagram as a view of the same system. Choose the view that answers th
 ## Design or revise a model
 
 1. Establish the system boundary, audience, and level of detail. Determine whether the task documents an existing system or proposes a design. Ground existing behavior in the supplied requirements, code, or model. Mark proposals, assumptions, and unresolved rules where they affect the diagram. Ask only for missing decisions that prevent meaningful progress.
-2. Use the requested diagram type or use the table below. Build the smallest set that covers the requested questions. Read [Notation and source links](references/notation.md) for the diagram types you use.
+2. Use the requested diagram type or use the table below. Build the smallest set that covers the requested questions. Read the relevant sections of the [offline notation reference](references/notation.md). Consult linked sources when exact version-specific conformance is required.
 3. Draft the elements and relationships before choosing the layout. Use the project's domain terms and existing diagram conventions. For multi-view work, give related views a shared scenario name or requirement ID and use the same success and failure outcomes.
 4. Apply the checks below and deliver editable source in the requested format. For a report or an archive-based task, read [Report and model examples](references/report-and-model-examples.md).
 
